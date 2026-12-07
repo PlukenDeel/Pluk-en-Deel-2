@@ -1,13 +1,40 @@
 items:
+  - foto: /images/uploads/werkgroep-vergadering.jpg
+    foto_alt: Werkgroepleden zitten buiten op een terras in overleg
+    bijschrift: De werkgroep plant het seizoen
+  - foto: /images/uploads/werkgroep-gezellig.jpg
+    foto_alt: Drie vrijwilligers zitten gezellig samen in de tuin met een hond
+    bijschrift: Gezelligheid hoort erbij
+  - foto: /images/uploads/IMG_8115-1.jpeg
+    foto_alt: Vrijwilliger plukt appels van een grote boom in een tuin
+    bijschrift: Plukken bij tuineigenaren in de buurt
+  - foto: /images/uploads/schilmoment-korenhof-licht.jpg
+    foto_alt: Mensen schillen appels aan tafels in een lichte zaal met grote ramen
+    bijschrift: Schillen in De Korenhof, Aalden
+  - foto: /images/uploads/schilmoment-korenhof-sfeerfoto.jpg
+    foto_alt: Overzicht van de schilzaal met vrijwilligers aan de tafels
+    bijschrift: Iedereen is welkom bij het schilmoment
   - foto: /images/uploads/IMG_8127-1.jpeg
-    foto_alt: Een volle zaal vrijwilligers die samen appels zitten te schillen in De Korenhof
-    bijschrift: Schillen in De Korenhof — iedereen welkom
+    foto_alt: Een volle zaal vrijwilligers die samen appels zitten te schillen
+    bijschrift: Samen schillen gaat snel
+  - foto: /images/uploads/koken-korenhof.jpg
+    foto_alt: Vrijwilliger roert in een grote pan appels op het fornuis
+    bijschrift: Van appel tot moes
   - foto: /images/uploads/IMG_8128-1.jpeg
     foto_alt: Vijf lachende vrijwilligers in schort in de keuken, klaar om te koken
     bijschrift: Het kookteam staat klaar
   - foto: /images/uploads/schilmiddag-2026.jpg
     foto_alt: Rijen gevulde potten appelmoes op een aanrechtblad in de keuken
     bijschrift: Het resultaat — potten moes en jam
-  - foto: /images/uploads/IMG_8115-1.jpeg
-    foto_alt: Vrijwilliger plukt appels van een grote boom in een tuin
-    bijschrift: Plukken bij tuineigenaren in de buurt
+  - foto: /images/uploads/verkoop-fair-groen-coevorden.jpg
+    foto_alt: Vrijwilliger achter een kraam vol potten bij de Fair Groen Coevorden
+    bijschrift: Verkoop bij Fair Groen Coevorden
+  - foto: /images/uploads/verkoop-plus-aalden.jpg
+    foto_alt: Vrijwilliger legt het verhaal van Pluk en Deel uit aan kinderen bij de PLUS
+    bijschrift: Verkoop bij de PLUS in Aalden
+  - foto: /images/uploads/extra-foto-1.jpg
+    foto_alt: Twee vrolijke verkopers naast een tafel vol potten appelmoes bij de PLUS
+    bijschrift: Trots op de opbrengst
+  - foto: /images/uploads/extra-foto-2.jpg
+    foto_alt: Man en vrouw geven elkaar lachend een pot appelmoes over bij de PLUS
+    bijschrift: Een potje voor het goede doel
